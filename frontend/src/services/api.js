@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create an Axios instance
 const api = axios.create({
-  baseURL: "http://localhost:5002/api", // Your backend API URL
+  baseURL: "https://resplendent-smile-production.up.railway.app/api", // Your backend API URL
   headers: {
     "Content-Type": "application/json",
   },
